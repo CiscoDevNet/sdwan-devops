@@ -25,7 +25,7 @@ jobs:
     runs-on: self-hosted
     steps:
       - name: Checkout Inventory
-        uses: actions/checkout@v2
+        uses: actions/checkout@0717577d45739eb3c851188b29f50ed6c0b2194e # v2.8.0
         with:
           submodules: recursive
       - name: Run ansible-lint
@@ -42,7 +42,7 @@ jobs:
       CSR1000V_IMAGE: 'csr1000v-170101'    
     steps:
       - name: Checkout Inventory
-        uses: actions/checkout@v2
+        uses: actions/checkout@0717577d45739eb3c851188b29f50ed6c0b2194e # v2.8.0
         with:
           submodules: recursive
       - name: Clean Existing Deployment
@@ -78,7 +78,7 @@ jobs:
       CSR1000V_IMAGE: 'csr1000v-170101'
     steps:
       - name: Checkout Inventory
-        uses: actions/checkout@v2
+        uses: actions/checkout@0717577d45739eb3c851188b29f50ed6c0b2194e # v2.8.0
         with:
           submodules: recursive
       - name: Clean Existing Deployment
@@ -114,7 +114,7 @@ jobs:
       CSR1000V_IMAGE: 'csr1000v-170101'
     steps:
       - name: Checkout Inventory
-        uses: actions/checkout@v2
+        uses: actions/checkout@0717577d45739eb3c851188b29f50ed6c0b2194e # v2.8.0
         with:
           submodules: recursive
       - name: Clean Existing Deployment
